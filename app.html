@@ -1,0 +1,28 @@
+<h1>If else in Angular</h1>
+
+<!-- @if (x<10) {
+  <div style="width: 200px; height: 200px; background-color: red;"></div>
+} -->
+
+<button (click)="hide()">Hide div </button>
+<button (click)="show()">Show</button>
+<button (click)="toggle()">toggle</button>
+
+
+@if (display) {
+  <div style="width: 200px; height: 200px; background-color: rgb(55, 0, 255);"></div>
+}
+
+<hr>
+
+<button  (clcik)="toggletwo()">Toggle tow div </button>
+
+@if (toggletwo) {
+  <div style="width: 200px; height: 200px; background-color: rgb(0, 255, 34);"></div>
+} @else {
+  <div style="width: 200px; height: 200px; background-color: rgb(255, 0, 221);"></div>
+}
+
+
+
+
